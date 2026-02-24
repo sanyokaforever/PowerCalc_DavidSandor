@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerCalc", "PowerCalc\PowerCalc.csproj", "{4C9E973E-7B23-4E1D-A9E7-23F1C54A8AEE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PowerCalcAndTest", "PowerCalcAndTest\PowerCalcAndTest.csproj", "{E7A55AE4-13A8-44D1-A0BB-E0DEB1F76B86}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4C9E973E-7B23-4E1D-A9E7-23F1C54A8AEE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4C9E973E-7B23-4E1D-A9E7-23F1C54A8AEE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4C9E973E-7B23-4E1D-A9E7-23F1C54A8AEE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4C9E973E-7B23-4E1D-A9E7-23F1C54A8AEE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E7A55AE4-13A8-44D1-A0BB-E0DEB1F76B86}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E7A55AE4-13A8-44D1-A0BB-E0DEB1F76B86}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E7A55AE4-13A8-44D1-A0BB-E0DEB1F76B86}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E7A55AE4-13A8-44D1-A0BB-E0DEB1F76B86}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {62DEA4BB-6A2F-4F64-B9E3-254E535F1A5F}
+	EndGlobalSection
+EndGlobal
